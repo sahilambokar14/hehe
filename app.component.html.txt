@@ -1,0 +1,109 @@
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" routerLink="/home">
+        <i class="fa-solid fa-box"></i>
+        Bliss Courier
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/home">
+              Home
+            </a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"
+               href="#"
+               role="button"
+               data-bs-toggle="dropdown"
+               aria-expanded="false">
+              Parcels
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" routerLink="/parcels/add">
+                  Add Parcel
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" routerLink="/parcels/search">
+                  Search Parcel
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" routerLink="/parcels/update">
+                  Update Status
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"
+               href="#"
+               role="button"
+               data-bs-toggle="dropdown"
+               aria-expanded="false">
+              Companies
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" routerLink="/companies/add">
+                  Add Company
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" routerLink="/companies/search">
+                  Search Company
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" routerLink="/companies/update">
+                  Update Rating
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/track">
+              Track Parcel
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/login">
+              Login
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/register">
+              Register
+            </a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center text-white"
+             *ngIf="username">
+          <span class="me-3">
+            {{username}} ({{role}})
+          </span>
+          <button class="btn btn-light btn-sm"
+                  (click)="logout()">
+            Logout
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="container my-4">
+  <router-outlet></router-outlet>
+</main>

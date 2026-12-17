@@ -1,0 +1,28 @@
+.hero {
+  background: linear-gradient(
+    120deg,
+    #172554,
+    #2563eb
+  );
+  padding: 70px 20px !important;
+}
+.hero h1 {
+  font-size: 36px;
+}
+.hero p {
+  font-size: 17px;
+}
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+}
+.card p {
+  color: #64748b;
+  font-size: 14px;
+}
+.card h5 {
+  font-weight: 600;
+}

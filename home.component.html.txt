@@ -1,0 +1,149 @@
+<div class="container">
+  <!-- Hero Section -->
+  <section class="hero text-center text-white p-5 rounded-4 mb-4">
+    <h1 class="fw-bold">
+      Welcome to Bliss Courier
+    </h1>
+    <p class="mt-3">
+      Fast, reliable and transparent parcel delivery,
+      from your doorstep to anywhere in the world.
+    </p>
+    <div class="mt-4">
+      <a routerLink="/parcels/add"
+         class="btn btn-light me-3">
+        Add New Parcel
+      </a>
+      <a routerLink="/companies/add"
+         class="btn btn-outline-light">
+        Add New Company
+      </a>
+    </div>
+  </section>
+  <!-- Welcome Section -->
+  <section class="card shadow-sm mb-4">
+    <div class="card-body">
+      <h3>Welcome</h3>
+      <p>
+        Please login or create an account to manage
+        parcels and courier companies.
+      </p>
+    </div>
+  </section>
+  <!-- About Us Section -->
+  <section class="card shadow-sm mb-4">
+    <div class="card-body">
+      <h3>About Us</h3>
+      <p>
+        Bliss Courier Services brings together trusted
+        courier companies on one simple platform.
+        Customers can search and track their parcels
+        with confidence while administrators manage
+        courier companies and deliveries efficiently.
+      </p>
+    </div>
+  </section>
+  <!-- Services Section -->
+  <section class="mb-5">
+    <h3 class="mb-4">Our Services</h3>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-truck fa-2x text-primary mb-3"></i>
+            <h5>Domestic Delivery</h5>
+            <p>
+              Quick and affordable parcel delivery
+              between cities across the country.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-plane fa-2x text-primary mb-3"></i>
+            <h5>International Delivery</h5>
+            <p>
+              Send parcels overseas with reliable
+              international courier partners.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-location-dot fa-2x text-primary mb-3"></i>
+            <h5>Parcel Tracking</h5>
+            <p>
+              Search for a parcel using its tracking
+              number to check its delivery status.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-building fa-2x text-primary mb-3"></i>
+            <h5>Courier Partners</h5>
+            <p>
+              Browse courier companies, their
+              services, locations and ratings.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Highlights Section -->
+  <section class="mb-5">
+    <h3 class="mb-4">Why Choose Us</h3>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-top border-primary border-3">
+          <div class="card-body">
+            <h5>Easy Tracking</h5>
+            <p>
+              Follow every step from booking
+              to successful delivery.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-top border-primary border-3">
+          <div class="card-body">
+            <h5>Trusted Partners</h5>
+            <p>
+              Courier companies are listed with
+              ratings to help you choose.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-top border-primary border-3">
+          <div class="card-body">
+            <h5>Secure Access</h5>
+            <p>
+              Your account is protected with
+              secure authentication.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-top border-primary border-3">
+          <div class="card-body">
+            <h5>Simple to Use</h5>
+            <p>
+              A clean and easy-to-follow experience
+              for every customer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
