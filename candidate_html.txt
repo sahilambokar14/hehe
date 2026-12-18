@@ -1,0 +1,39 @@
+<div class="container">
+  <h3 class="title">CANDIDATES LIST</h3>
+
+  <div class="buttons">
+    <button (click)="showIT()">IT - Candidates</button>
+    <button (click)="showNonIT()">Non-IT - Candidates</button>
+    <button (click)="applyFilter()">Filter Candidates</button>
+  </div>
+
+  <table *ngIf="showITCandidates">
+    <tr>
+      <th>Name</th><th>Department</th><th>CGPA</th><th>Arrears</th><th>Aptitude Score(50)</th>
+    </tr>
+    <tr *ngFor="let c of candidates_IT">
+      <td>{{ c.name }}</td><td>{{ c.department }}</td><td>{{ c.cgpa }}</td>
+      <td>{{ c.arrears }}</td><td>{{ c.aptitudeScore }}</td>
+    </tr>
+  </table>
+
+  <table *ngIf="showNonITCandidates">
+    <tr>
+      <th>Name</th><th>Department</th><th>CGPA</th><th>Arrears</th><th>Aptitude Score(50)</th>
+    </tr>
+    <tr *ngFor="let c of candidates_nonIT">
+      <td>{{ c.name }}</td><td>{{ c.department }}</td><td>{{ c.cgpa }}</td>
+      <td>{{ c.arrears }}</td><td>{{ c.aptitudeScore }}</td>
+    </tr>
+  </table>
+
+  <div *ngIf="selectedCandidates.length > 0">
+    <p>Number of selected candidates: {{ count }}</p>
+    <table>
+      <tr><th>Name</th><th>Department</th><th>CGPA</th></tr>
+      <tr *ngFor="let c of selectedCandidates">
+        <td>{{ c.name }}</td><td>{{ c.department }}</td><td>{{ c.cgpa }}</td>
+      </tr>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,53 @@
+import { Component } from '@angular/core';
+import { from } from 'rxjs';
+import { filter, count } from 'rxjs/operators';
+
+@Component({
+  selector: 'app-candidates',
+  templateUrl: './candidates.component.html',
+  styleUrls: ['./candidates.component.css']
+})
+export class CandidatesComponent {
+  // Keep the template's initialized arrays (candidates_IT, candidates_nonIT)
+  // and variables as they are. Shown here only for reference:
+  showITCandidates: boolean = true;
+  showNonITCandidates: boolean = true;
+  filteredCandidates_IT: any[] = [];
+  filteredCandidates_nonIT: any[] = [];
+  selectedCandidates: any[] = [];
+  count: number = 0;
+  candidates_IT: any[] = [ /* given */ ];
+  candidates_nonIT: any[] = [ /* given */ ];
+
+  showIT() {
+    this.showITCandidates = !this.showITCandidates;
+  }
+
+  showNonIT() {
+    this.showNonITCandidates = !this.showNonITCandidates;
+  }
+
+  applyFilter() {
+    this.filteredCandidates_IT = this.candidates_IT.filter(
+      c => c.aptitudeScore >= 40 && c.arrears === 0
+    );
+    this.filteredCandidates_nonIT = this.candidates_nonIT.filter(
+      c => c.aptitudeScore >= 30 && c.arrears <= 2
+    );
+    this.combine();
+  }
+
+  combine() {
+    this.selectedCandidates = [
+      ...this.filteredCandidates_IT,
+      ...this.filteredCandidates_nonIT
+    ];
+    this.noSelected();
+  }
+
+  noSelected() {
+    from(this.selectedCandidates)
+      .pipe(count())
+      .subscribe(total => (this.count = total));
+  }
+}
