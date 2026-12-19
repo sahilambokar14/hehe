@@ -1,0 +1,18 @@
+import { Injectable } from '@angular/core';
+import { Observable, Subject } from 'rxjs';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class ChatRoomService {
+  //  Declare a private RxJS Subject to handle string messages internally
+  private messageSubject = new Subject<any>();
+
+  sendMessage(message: any) {
+    this.messageSubject.next(message);
+  }
+
+  getMessage(): Observable<any> {
+    return this.messageSubject.asObservable();
+  }
+}
