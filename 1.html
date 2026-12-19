@@ -1,0 +1,30 @@
+<div class="chat-container">
+    <h2>Chatter Box</h2>
+    <div class="user-section">
+        <label for="sender">Sender:</label>
+        <input type="text" id="sender" name="sender" placeholder="Sender"
+               [(ngModel)]="sender" />
+    </div>
+
+    <div class="message-area">
+        <label for="message">Message:</label>
+        <input type="text" id="message" name="message" placeholder="Type a message"
+               [(ngModel)]="message" />
+        <button type="button" id="sendButton" (click)="sendMessage()">Send</button>
+    </div>
+
+    <div class="reply-section">
+        <label for="replyMessage">Reply:</label>
+        <input type="text" id="replyMessage" name="replyMessage" placeholder="Type a reply"
+               [(ngModel)]="replyMessage" />
+        <button type="button" id="replyButton" (click)="sendReply()">Reply</button>
+    </div>
+
+    <div class="received-message-section">
+        <p>Chat history</p>
+        <div *ngFor="let msg of messages" class="message-item"
+             [ngClass]="msg.type === 'sent' ? 'sent' : 'received'">
+            {{ msg.text }}
+        </div>
+    </div>
+</div>
